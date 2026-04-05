@@ -1,0 +1,12 @@
+# 의존성 폴더 (절대 올리면 안 됨)
+node_modules/
+
+# 로그 파일
+*.log
+
+# OS 설정 파일
+.DS_Store
+Thumbs.db
+
+# 환경 변수 파일 (보안상 중요)
+.env

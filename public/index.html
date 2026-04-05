@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>게시판 웹사이트</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+    <script defer src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script type="module" src="js/main.js"></script>
+</head>
+<body>
+    <header>
+        <div class="top-header">
+            <div class="header-container">
+                <h1>게시판 사이트</h1>
+                <div class="button-group">
+                    <a href="/login.html" class="header-btn">로그인</a>
+                    <a href="/signup.html" class="header-btn signup-btn">회원가입</a>
+                </div>
+            </div>
+        </div>
+        <div class="nav-bar">
+            <div class="nav-container">
+                <nav>
+                    <ul>
+                        <li><a href="/index.html">홈</a></li>
+                        <li><a href="/users.html">회원목록</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropbtn">메뉴</a>
+                            <div class="dropdown-content">
+                                <a href="/index.html">게시판</a>
+                                <a href="#">소개</a>
+                                <a href="#">연락처</a>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="banner">
+        <div class="swiper-container">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="https://picsum.photos/id/1018/1200/400" alt="배너 이미지 1">
+                    <div class="slide-caption">프론트엔드 실습 배너 1</div>
+                </div>
+                <div class="swiper-slide">
+                    <img src="https://picsum.photos/id/1021/1200/400" alt="배너 이미지 2">
+                    <div class="slide-caption">프론트엔드 실습 배너 2</div>
+                </div>
+                <div class="swiper-slide">
+                    <img src="https://picsum.photos/id/1025/1200/400" alt="배너 이미지 3">
+                    <div class="slide-caption">프론트엔드 실습 배너 3</div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </section>
+
+    <section class="board">
+        <h2>게시판</h2>
+        <div id="posts-container">
+            <!-- 게시물들이 여기에 동적으로 추가될 예정 -->
+        </div>
+        <div id="pagination"></div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 게시판 사이트. 모든 권리 보유.</p>
+    </footer>
+</body>
+</html>

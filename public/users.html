@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회원목록</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="top-header">
+            <div class="header-container">
+                <h1>게시판 사이트</h1>
+                <div class="button-group">
+                    <a href="/login.html" class="header-btn">로그인</a>
+                    <a href="/signup.html" class="header-btn signup-btn">회원가입</a>
+                </div>
+            </div>
+        </div>
+        <div class="nav-bar">
+            <div class="nav-container">
+                <nav>
+                    <ul>
+                        <li><a href="/index.html">홈</a></li>
+                        <li><a href="/users.html">회원목록</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropbtn">메뉴</a>
+                            <div class="dropdown-content">
+                                <a href="/index.html">게시판</a>
+                                <a href="#">소개</a>
+                                <a href="#">연락처</a>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="form-container">
+            <h2>저장된 회원 목록</h2>
+            <div id="user-list"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 게시판 사이트. 모든 권리 보유.</p>
+    </footer>
+
+    <script type="module" src="js/users.js"></script>
+</body>
+</html>

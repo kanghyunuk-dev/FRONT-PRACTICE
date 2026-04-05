@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>로그인</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="top-header">
+            <div class="header-container">
+                <h1>게시판 사이트</h1>
+                <div class="button-group">
+                    <a href="/login.html" class="header-btn">로그인</a>
+                    <a href="/signup.html" class="header-btn signup-btn">회원가입</a>
+                </div>
+            </div>
+        </div>
+        <div class="nav-bar">
+            <div class="nav-container">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">홈</a></li>
+                        <li><a href="users.html">회원목록</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropbtn">메뉴</a>
+                            <div class="dropdown-content">
+                                <a href="index.html">게시판</a>
+                                <a href="#">소개</a>
+                                <a href="#">연락처</a>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="form-container">
+            <h2>로그인</h2>
+            <form id="login-form" action="/api/login" method="post">
+                <div class="form-group">
+                    <label for="email">이메일</label>
+                    <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">비밀번호</label>
+                    <input type="password" id="password" name="password" placeholder="비밀번호" required>
+                </div>
+                <button type="submit" class="submit-btn">로그인</button>
+                <div id="feedback" class="feedback-message"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 게시판 사이트. 모든 권리 보유.</p>
+    </footer>
+
+    <script type="module" src="js/login.js"></script>
+</body>
+</html>
