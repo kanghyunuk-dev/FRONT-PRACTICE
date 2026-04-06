@@ -1,6 +1,18 @@
 const form = document.getElementById('signup-form');
 const feedback = document.getElementById('feedback');
 
+
+const passwordInput = document.getElementById('password');
+passwordInput.addEventListener('input', () => {
+    const value = passwordInput.value;
+    const regex = /(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}/;
+
+    if (!regex.test(value)) {
+        passwordInput.setCustomValidity('영문자+숫자 포함 8자 이상');
+    } else {
+        passwordInput.setCustomValidity('');
+    }
+});
 form.addEventListener('submit', async (event) => {
     event.preventDefault();
     feedback.textContent = '';
@@ -10,6 +22,7 @@ form.addEventListener('submit', async (event) => {
     const email = document.getElementById('email').value.trim();
     const password = document.getElementById('password').value;
     const confirmPassword = document.getElementById('confirm-password').value;
+
 
     if (password !== confirmPassword) {
         feedback.textContent = '비밀번호가 일치하지 않습니다.';
